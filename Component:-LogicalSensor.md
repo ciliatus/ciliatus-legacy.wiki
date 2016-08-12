@@ -9,11 +9,9 @@ Controlunits read data from logical sensors through physical sensors and sends t
 
 ## Relations
 
-_belongsTo_ App\PhysicalSensor
-
-_hasMany_ App\LogicalSensorThreshold
-
-_hasMany_ App\Sensorreading
+* _belongsTo_ App\PhysicalSensor
+* _hasMany_ App\LogicalSensorThreshold
+* _hasMany_ App\Sensorreading
 
 ## API examples
 _/api/v1/logical_sensors_ (GET)
