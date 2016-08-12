@@ -16,7 +16,7 @@ After you finished the setup, you can go to you user settings and start the Tele
 
 ### Troubleshooting
 
-#### 1. No messages reach your server
+#### 1. No messages reach my server
 
 This can have multiple causes. First make sure the webhook URL is correct and the token is defined in your `.env`
 
