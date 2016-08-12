@@ -10,7 +10,7 @@ Detailed instructions can be found in the Telegram documentation: [https://core.
 
 After you have obtained your bot's authorization token, set the `TELEGRAM_BOT_TOKEN` and `TELEGRAM_BOT_NAME` variables in `.env`.
 To be able to receive bot messages, you now have to enable Telegram's webhook feature.
-This will ask Telegram to redirect all messages directed to your bot via POST to ciliatus' API. Detailed instructions can be found here: [https://core.telegram.org/bots/api#setwebhook](https://core.telegram.org/bots/api#setwebhook). Make sure to set your `TELEGRAM_WEBHOOK_TOKEN` first. The webhook URL will be <yourdomain.com>/telegram/<TELEGRAM_WEBHOOK_TOKEN>.
+This will ask Telegram to redirect all messages directed to your bot via POST to ciliatus' API. Detailed instructions can be found here: [https://core.telegram.org/bots/api#setwebhook](https://core.telegram.org/bots/api#setwebhook). Make sure to set your `TELEGRAM_WEBHOOK_TOKEN` first. The webhook URL will be yourdomain.com/telegram/TELEGRAM_WEBHOOK_TOKEN.
 
 After you finished the setup, you can go to you user settings and start the Telegram setup for your account.
 
