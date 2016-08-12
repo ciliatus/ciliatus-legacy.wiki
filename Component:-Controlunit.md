@@ -5,6 +5,92 @@ A `Controlunit` collects data from sensors and sends commands to appliances like
 
 Plans and software for ciliatus Controlunit based on a Raspberry PI will be available (and is partially already available) in it's seperate respository: [https://github.com/dasprot/ciliatus_controlunit](https://github.com/dasprot/ciliatus_controlunit).
 
-### Configuration
+## API examples
+index:
+```
+{
+  "http_code": 200,
+  "data": [
+    {
+      "id": "6441ab30-526b-11e6-b548-23b26c2fbf48",
+      "name": "CU_01",
+      "timestamps": {
+        "created": "2016-07-25 13:26:27",
+        "updated": "2016-08-12 13:50:17"
+      }
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "total_items": 1,
+      "total_pages": 1,
+      "current_page": 1,
+      "per_page": 10
+    }
+  }
+}
+```
+
+show:
+```
+{
+  "http_code": 200,
+  "data": {
+    "id": "6441ab30-526b-11e6-b548-23b26c2fbf48",
+    "name": "CU_01",
+    "timestamps": {
+      "created": "2016-07-25 13:26:27",
+      "updated": "2016-08-12 13:50:17"
+    }
+  },
+  "meta": []
+}
+```
+
+store
+```
+{
+  "http_code": 200,
+  "data": {
+    "id": "29fc9060-6083-11e6-b903-7f3fa6868310"
+  },
+  "meta": {
+    "redirect": {
+      "uri": "https://yourdomain.com/controlunits/29fc9060-6083-11e6-b903-7f3fa6868310/edit",
+      "delay": 100
+    }
+  }
+}
+```
+
+update:
+```
+{
+  "http_code": 200,
+  "data": [],
+  "meta": {
+    "redirect": {
+      "uri": "https://yourdomain.com/controlunits",
+      "delay": 1000
+    }
+  }
+}
+```
+
+delete:
+```
+{
+  "http_code": 200,
+  "data": [],
+  "meta": {
+    "redirect": {
+      "uri": "https://yourdomain.com/controlunits",
+      "delay": 2000
+    }
+  }
+}
+```
+
+## Configuration
 
 _see [https://github.com/dasprot/ciliatus_controlunit/wiki/Configuration](https://github.com/dasprot/ciliatus_controlunit/wiki/Configuration)_
