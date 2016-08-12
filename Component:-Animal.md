@@ -4,9 +4,8 @@ Namespace `app\Animal`
 
 ## Relations
 
-_belongsTo_ App\Terrarium
-
-_hasMany_ App\File
+* _belongsTo_ App\Terrarium
+* _hasMany_ App\File
 
 ## API examples
 _/api/v1/animals_ (GET)
