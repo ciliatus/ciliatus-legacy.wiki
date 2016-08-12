@@ -83,7 +83,7 @@ _/api/v1/animals_ (POST)
 }
 ```
 
-_/api/v1/controlunits/938e4030-597e-11e6-9444-ef9df51d1c6b_ (PUT)
+_/api/v1/animals/938e4030-597e-11e6-9444-ef9df51d1c6b_ (PUT)
 ```
 {
   "http_code": 200,
@@ -97,7 +97,7 @@ _/api/v1/controlunits/938e4030-597e-11e6-9444-ef9df51d1c6b_ (PUT)
 }
 ```
 
-_/api/v1/controlunits/938e4030-597e-11e6-9444-ef9df51d1c6b_ (DELETE)
+_/api/v1/animals/938e4030-597e-11e6-9444-ef9df51d1c6b_ (DELETE)
 ```
 {
   "http_code": 200,
