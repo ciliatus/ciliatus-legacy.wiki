@@ -21,7 +21,7 @@ Welcome to the ciliatus wiki!
 * `QUEUE_DRIVER` Queue driver (e.g. `sync`)
 
 ##### Telegram settings
-* `TELEGRAM_WEBHOOK_TOKEN` When using Telegram notifications you have to register a bot and use it's setWebhook to redirect messages to ciliatus (see Notifications/Telegram section). To make sure noone sends fake Telegram requests, generate a random key and store it in this variable. The route /api/v1/telegram/<token> can then be used as the webhook URL for Telegram
+* `TELEGRAM_WEBHOOK_TOKEN` When using Telegram notifications you have to register a bot and use it's setWebhook to redirect messages to ciliatus (see Notifications/Telegram section). To make sure noone sends fake Telegram requests, generate a random key and store it in this variable. The route `/api/v1/telegram/<token>` can then be used as the webhook URL for Telegram
 * `TELEGRAM_BOT_TOKEN` Token you received from BotFather upon creating your bot
 * `TELEGRAM_BOT_NAME` Your bot's name
 
