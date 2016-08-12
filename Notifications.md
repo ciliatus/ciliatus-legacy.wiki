@@ -20,7 +20,7 @@ After you finished the setup, you can go to you user settings and start the Tele
 
 This can have multiple causes. First make sure the webhook URL is correct and the token is defined in your `.env`
 
-Telegram will only push you messages if you have a valid SSL certificate. You can either use a certificate signed by a public CA (e.g. you can obtain Let's Encrypt certificates for free) or use a self signed certificate. Make sure you use the `certificate` parameter when calling Telegram's `setWebhook` method, like it's explained in their documentation.
+Telegram will only push you messages if you have a valid SSL certificate. You can either use a certificate signed by a public CA (e.g. you can obtain Let's Encrypt certificates for free) or use a self signed certificate. Make sure you use the `certificate` parameter when calling Telegram's `setWebhook` method when using self signed certificates, like it's explained in their documentation.
 
 If you have multiple SSL certificates for multiple domains on one host it could be required that your server serves the certificate of your ciliatus domain first, in case Telegram can't handle SNI requests (I'm not 100% on this yet)
 
