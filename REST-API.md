@@ -19,6 +19,8 @@ The base JSON the API returns consists of `data` or `error` and `meta`:
 
 The data field can contain a single model, or a paginated list of models. In the later case you will also find pagination information in the meta section. See the components' wiki pages for detailed information.
 
+Usually, data contains more details when requesting an explicit model (show) instead of indexing.
+
 #### meta
 
 * redirect contains redirect information for the ciliatus frontend
