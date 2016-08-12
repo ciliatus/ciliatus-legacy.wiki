@@ -4,10 +4,10 @@ Namespace `app\Terrarium`
 
 ## Relations
 
-_hasMany_ App\PhysicalSensor
-_hasMany_ App\LogicalSensor
-_hasMany_ App\Animal
-_hasMany_ App\File
+* _hasMany_ App\PhysicalSensor
+* _hasMany_ App\LogicalSensor
+* _hasMany_ App\Animal
+* _hasMany_ App\File
 
 ## API examples
 _/api/v1/terraria_ (GET)
