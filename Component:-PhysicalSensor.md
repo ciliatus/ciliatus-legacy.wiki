@@ -9,9 +9,9 @@ Controlunits read data from logical sensors through physical sensors and sends t
 
 ## Relations
 
-*_belongsTo_ App\Terrarium
-*_belongsTo_ App\Controlunit
-*_hasMany_ App\LogicalSensor
+* _belongsTo_ App\Terrarium
+* _belongsTo_ App\Controlunit
+* _hasMany_ App\LogicalSensor
 
 
 ## API examples
