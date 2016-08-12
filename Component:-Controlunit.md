@@ -7,7 +7,7 @@ Plans and software for ciliatus Controlunit based on a Raspberry PI will be avai
 
 ## Relations
 
-_hasMany_ App\PhysicalSensor
+* _hasMany_ App\PhysicalSensor
 
 ## API examples
 _/api/v1/controlunits_ (GET)
