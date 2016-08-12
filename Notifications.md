@@ -24,8 +24,6 @@ Telegram will only push you messages if you have a valid SSL certificate. You ca
 
 If you have multiple SSL certificates for multiple domains on one host it could be required that your server serves the certificate of your ciliatus domain first, in case Telegram can't handle SNI requests (I'm not 100% on this yet)
 
-***
-
 #### 2. I don't receive messages from my bot
 
 Make sure you have contacted your bot first. Telegram bots can only talk to you, if you have initaed the conversation with /start`
