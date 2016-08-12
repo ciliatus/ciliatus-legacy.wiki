@@ -72,14 +72,14 @@ For this example we will be using the `Animal` model.
 * Requires ability: grant_api-read
 
 **Create**
-* URL: /animal
+* URL: /animals
 * Method: POST
 * Parameters: _Depending on the model, normally (String)_ name
 * Returns: Success/Error details and id of the new model
 * Requires ability: grant_api-write:animal
 
 **Delete**
-* URL: /animal/$id/delete
+* URL: /animals/$id/delete
 * Method: DELETE
 * Parameters:
   * _(UUID)_ id - Animal ID
@@ -87,7 +87,7 @@ For this example we will be using the `Animal` model.
 * Requires ability: grant_api-write:animal
 
 **Update**
-* URL /animal/$id
+* URL /animals/$id
 * Method: PUT/PATCH
 * Parameters:
   * _(UUID)_ id - Animal ID
