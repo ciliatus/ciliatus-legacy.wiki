@@ -5,6 +5,7 @@ Namespace `app\Animal`
 ## Relations
 
 _belongsTo_ App\Terrarium
+
 _hasMany_ App\File
 
 ## API examples
