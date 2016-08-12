@@ -2,7 +2,7 @@ Welcome to the ciliatus wiki!
 
 # Setup
 
-#### 1. rename `.env.example` to `.env` and set parameters
+### 1. rename `.env.example` to `.env` and set parameters
 ##### Application settings (for details, see laravel documentation)
 * `APP_DEBUG` Set to `true` while testing. Change to `false` before going live
 * `APP_KEY` Random generated base64 key required by laravel (e.g. `base64:Y2lsaWF0dXM=`)
@@ -32,12 +32,12 @@ Welcome to the ciliatus wiki!
 * `CACHE_API_TERRARIUM_SHOW_DURATION` Duration in seconds that data received through /api/v1/terraria/<id> will be held in cache
 * `CACHE_API_TERRARIUM_GRAPH_DURATION` Duration in seconds the data for the Sensorreading graph of a terrairum should remain in cache.
 
-#### 2. Migrations
+### 2. Migrations
 
 Populate your new database by running
 
 `php artisan:migrate`
 
-#### 3. First login _(not yet implemented)_
+### 3. First login _(not yet implemented)_
 
 Open `<yourdomain.com>/setup/<APP_KEY>` and follow the steps to create your first user.
