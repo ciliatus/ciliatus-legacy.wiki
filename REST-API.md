@@ -79,7 +79,7 @@ For this example we will be using the `Animal` model.
 * Requires ability: grant_api-write:animal
 
 **Delete**
-* URL: /animals/$id/delete
+* URL: /animals/$id
 * Method: DELETE
 * Parameters:
   * _(UUID)_ id - Animal ID
