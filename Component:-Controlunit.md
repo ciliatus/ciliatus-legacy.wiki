@@ -6,7 +6,7 @@ A `Controlunit` collects data from sensors and sends commands to appliances like
 Plans and software for ciliatus Controlunit based on a Raspberry PI will be available (and is partially already available) in it's seperate respository: [https://github.com/dasprot/ciliatus_controlunit](https://github.com/dasprot/ciliatus_controlunit).
 
 ## API examples
-index:
+_/api/v1/controlunits_ (GET)
 ```
 {
   "http_code": 200,
@@ -31,7 +31,7 @@ index:
 }
 ```
 
-show:
+_/api/v1/controlunits/6441ab30-526b-11e6-b548-23b26c2fbf48_ (GET)
 ```
 {
   "http_code": 200,
@@ -47,7 +47,7 @@ show:
 }
 ```
 
-store
+_/api/v1/controlunits_ (POST)
 ```
 {
   "http_code": 200,
@@ -63,7 +63,7 @@ store
 }
 ```
 
-update:
+_/api/v1/controlunits/6441ab30-526b-11e6-b548-23b26c2fbf48_ (PUT)
 ```
 {
   "http_code": 200,
@@ -77,7 +77,7 @@ update:
 }
 ```
 
-delete:
+_/api/v1/controlunits/6441ab30-526b-11e6-b548-23b26c2fbf48_ (DELETE)
 ```
 {
   "http_code": 200,
