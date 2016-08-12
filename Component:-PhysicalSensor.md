@@ -95,7 +95,7 @@ _/api/v1/physical_sensor_ (POST)
   },
   "meta": {
     "redirect": {
-      "uri": "https://yourdomain.com/phsysical_sensors/cecd89a0-54aa-11e6-97ee-13186da298c6/edit",
+      "uri": "https://yourdomain.com/physical_sensors/cecd89a0-54aa-11e6-97ee-13186da298c6/edit",
       "delay": 100
     }
   }
