@@ -14,7 +14,9 @@ Each Action is sorted within it's sequence using the sequence_sort_id property. 
 
 # ActionSequenceSchedule
 
-An `ActionSequenceSchedule` sets a start time for an ActionSequence. Controlunits can query ciliatus (/api/v1/controlunits/\<id\>/fetch_desired_states) to receive a list of components which should be turned on at this time.
+An `ActionSequenceSchedule` sets a start time for an ActionSequence. 
+When a Controlunit queries ciliatus to fetch desired states for components controlled by this Controlunit, every Action which should run is being copied to a `RunningAction`. When the Action's duration is up, relative to the RunningAction's started_at property, it's finished_at property will be set - if all action's associated with this schedule are finished, they're RunningActions will be deleted.
+Controlunits can query ciliatus (/api/v1/controlunits/\<id\>/fetch_desired_states) to receive a list of components which should be turned on at this time.
 
 # API
 
