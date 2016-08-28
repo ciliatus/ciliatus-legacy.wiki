@@ -32,9 +32,7 @@ Controlunits can query ciliatus (/api/v1/controlunits/\<id\>/fetch_desired_state
 
 ## Relations
 
-* _belongsTo_ App\ActionSequenceSchedule
-* _hasMany_ App\ActionSequence
-* _hasMany_ App\Action
+* _belongsTo_ App\ActionSequence
 
 # API
 
