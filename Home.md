@@ -53,3 +53,16 @@ Populate your new database by running
 ### 3. First login _(not yet implemented)_
 
 Open `<yourdomain.com>/setup/<APP_KEY>` and follow the steps to create your first user.
+
+#### Until first time setup is implemented
+
+Do the following:
+
+```
+php artisan tinker
+$u = App\User::create()
+$u->name = "YourUsername"
+$u->email = "YourLoginEmail"
+$u->password = bcrypt("YourPassword")
+$u->save()
+```
