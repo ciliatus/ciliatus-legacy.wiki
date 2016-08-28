@@ -14,4 +14,23 @@ Each Action is sorted within it's sequence using the sequence_sort_id property. 
 
 # ActionSequenceSchedule
 
-An `ActionSequenceSchedule` sets a start time for an ActionSequence. Controlunits can query ciliatus (/controlunits/\<id\>/fetch_desired_states) to receive a list of components which should be turned on at this time.
+An `ActionSequenceSchedule` sets a start time for an ActionSequence. Controlunits can query ciliatus (/api/v1/controlunits/\<id\>/fetch_desired_states) to receive a list of components which should be turned on at this time.
+
+# API
+
+/api/v1/controlunits/\<id\>/fetch_desired_states:
+
+```
+{
+  "http_code":200,
+  "data": {
+    "Valve": {
+      "6d522760-526b-11e6-9bbe-7d56150a362c":"running"
+    },
+    "Pump": {
+      "68678610-526b-11e6-b6a0-090ef00e70e6":"running"
+    }
+  },
+  "meta":[]
+}
+```
