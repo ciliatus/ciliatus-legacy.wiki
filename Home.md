@@ -50,7 +50,11 @@ Populate your new database by running
 
 `php artisan:migrate`
 
-### 3. First login _(not yet implemented)_
+### 3. Pusher
+
+Change pusher key in /resources/assets/js/echo.js and call `gulp` to recompile, or change it in the compiled version in /public/js/vue.js
+
+### 4. First login _(not yet implemented)_
 
 Open `<yourdomain.com>/setup/<APP_KEY>` and follow the steps to create your first user.
 
