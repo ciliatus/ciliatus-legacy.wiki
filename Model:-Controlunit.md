@@ -3,7 +3,7 @@ Namespace `app\Controlunit`
 
 A `Controlunit` collects data from sensors and sends commands to appliances like a `Pump` or `Valve`.
 
-Plans and software for ciliatus Controlunit based on a Raspberry PI will be available (and is partially already available) in it's seperate respository: [https://github.com/dasprot/ciliatus_controlunit](https://github.com/dasprot/ciliatus_controlunit).
+Plans and software for ciliatus Controlunit based on a Raspberry PI will be available (and is partially already available) in it's seperate respository: [https://github.com/matthenning/ciliatus_controlunit](https://github.com/dasprot/ciliatus_controlunit).
 
 ## Relations
 
