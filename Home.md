@@ -60,13 +60,10 @@ Open `<yourdomain.com>/setup/<APP_KEY>` and follow the steps to create your firs
 
 #### Workaround until first time setup is implemented
 
-Do the following:
+Do the following to create your first user and grant him full admin abilities:
 
 ```
 php artisan tinker
-$u = App\User::create()
-$u->name = "YourUsername"
-$u->email = "YourLoginEmail"
-$u->password = bcrypt("YourPassword")
-$u->save()
+$u = App\User::create(['name' => 'YourNewUsername', 'email' => 'YourEmail', 'password' => bcrypt('YourPassword')])
+$u->grantFullAbilities()
 ```
