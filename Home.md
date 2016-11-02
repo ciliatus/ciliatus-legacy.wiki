@@ -54,11 +54,11 @@ Populate your new database by running
 
 Change pusher key in /resources/assets/js/echo.js and call `gulp` to recompile, or change it in the compiled version in /public/js/echo.js (close to the bottom of the file)
 
-### 4. First login _(not yet implemented)_
+### 4. First login _(not yet implemented, see workaround)_
 
 Open `<yourdomain.com>/setup/<APP_KEY>` and follow the steps to create your first user.
 
-#### Until first time setup is implemented
+#### Workaround until first time setup is implemented
 
 Do the following:
 
