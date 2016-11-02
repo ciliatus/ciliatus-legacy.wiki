@@ -52,7 +52,7 @@ Populate your new database by running
 
 ### 3. Pusher
 
-Change pusher key in /resources/assets/js/echo.js and call `gulp` to recompile, or change it in the compiled version in /public/js/vue.js
+Change pusher key in /resources/assets/js/echo.js and call `gulp` to recompile, or change it in the compiled version in /public/js/echo.js (close to the bottom of the file)
 
 ### 4. First login _(not yet implemented)_
 
