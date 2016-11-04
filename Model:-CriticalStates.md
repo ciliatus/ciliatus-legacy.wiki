@@ -6,7 +6,7 @@ The `CriticalState` will call `check_notifications_enabled` on the model it belo
 
 When a `LogicalSensorThreshold` fades, the `CriticalState` will again check whether it should send out notifications and send them if necessary.
 
-## Evaluating data and creating/recover CriticalStates
+## Creating andrecovering CriticalStates
 
 CriticalStates are created/recovered by evaluating LogicalSensor data and comparing them to their assigned thresholds.
 This process is trigged by calling /api/v1/critical_states/evaluate
