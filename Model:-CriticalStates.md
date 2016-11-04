@@ -5,3 +5,16 @@ A `CriticalState` is created when a `LogicalSensorThreshold` is being breached (
 The `CriticalState` will call `check_notifications_enabled` on the model it belongs to. (e.g. a `LogicalSensor`). This model will either check it's `notifications_enabled` property or again asks the model it belongs to by calling `check_notifications_enabled` on it, until a model with the `check_notifications_enabled` is found.
 
 When a `LogicalSensorThreshold` fades, the `CriticalState` will again check whether it should send out notifications and send them if necessary.
+
+## Evaluating data and creating/recover CriticalStates
+
+CriticalStates are created/recovered by evaluating LogicalSensor data and comparing them to their assigned thresholds.
+This process is trigged by calling /api/v1/critical_states/evaluate
+As an example you could use a cron job which calls this uri every minute:
+
+```
+webuser@host: crontab -e
+
+# m h  dom mon dow   command
+  * *   *   *   *    /(..)ciliatus/services/CriticalState_evaluate.sh >> /(..)ciliatus/services/log.log
+```
