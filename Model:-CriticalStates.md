@@ -10,7 +10,7 @@ When a `LogicalSensorThreshold` fades, the `CriticalState` will again check whet
 
 CriticalStates are created/recovered by evaluating LogicalSensor data and comparing them to their assigned thresholds.
 This process is trigged by calling /api/v1/critical_states/evaluate
-As an example you could use a cron job which calls this uri every minute:
+As an example you could use a cron job which calls this URI every minute, like this:
 
 ```
 webuser@host: crontab -e
