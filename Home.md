@@ -53,9 +53,11 @@ Populate your new database by running
 
 `php artisan:migrate`
 
-### 4. Pusher
+### 4. Broadcasting provider
 
-Change pusher key in /resources/assets/js/echo.js and call `gulp` to recompile, or change it in the compiled version in /public/js/echo.js (close to the bottom of the file)
+#### Pusher
+
+Change pusher key in /resources/assets/js/echo.js and call `gulp --production` to recompile, or change it in the compiled version in /public/js/echo.js
 
 ### 5. First login _(not yet implemented, see workaround)_
 
