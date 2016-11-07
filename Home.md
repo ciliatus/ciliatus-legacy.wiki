@@ -57,7 +57,7 @@ Populate your new database by running
 
 #### Pusher
 
-Change pusher key in resources/assets/js/echo.js and call `gulp --production` to recompile, or change it in the compiled version in/public/js/echo.js
+Change pusher key in resources/assets/js/echo.js and call `gulp --production` to recompile, or change it in the compiled version in /public/js/echo.js
 
 ### 5. First login _(not yet implemented, see workaround)_
 
