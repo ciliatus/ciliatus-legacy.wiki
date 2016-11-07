@@ -3,7 +3,10 @@ Welcome to the ciliatus wiki!
 
 # Setup
 
-### 1. rename `.env.example` to `.env` and set parameters
+### 1. Download required vendor libraries
+Run `composer update`
+
+### 2. rename `.env.example` to `.env` and set parameters
 ##### Application settings (for details, see laravel documentation)
 * `APP_DEBUG` Set to `true` while testing. Change to `false` before going live
 * `APP_KEY` Random generated base64 key required by laravel (e.g. `base64:Y2lsaWF0dXM=`)
@@ -44,17 +47,17 @@ Welcome to the ciliatus wiki!
 * `PUSHER_SECRET`
 * `PUSHER_APP_ID`
 
-### 2. Migrations
+### 3. Migrations
 
 Populate your new database by running
 
 `php artisan:migrate`
 
-### 3. Pusher
+### 4. Pusher
 
 Change pusher key in /resources/assets/js/echo.js and call `gulp` to recompile, or change it in the compiled version in /public/js/echo.js (close to the bottom of the file)
 
-### 4. First login _(not yet implemented, see workaround)_
+### 5. First login _(not yet implemented, see workaround)_
 
 Open `<yourdomain.com>/setup/<APP_KEY>` and follow the steps to create your first user.
 
