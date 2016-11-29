@@ -3,7 +3,7 @@ Welcome to the ciliatus wiki!
 
 # Setup
 
-### 1. Optional) Download required vendor libraries
+### 1. (Optional) Download required vendor libraries
 Run `composer update`
 Alternatively use the libraries already included
 
