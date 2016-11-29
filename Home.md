@@ -3,8 +3,9 @@ Welcome to the ciliatus wiki!
 
 # Setup
 
-### 1. Download required vendor libraries
+### 1. Optional) Download required vendor libraries
 Run `composer update`
+Alternatively use the libraries already included
 
 ### 2. rename `.env.example` to `.env` and set parameters
 ##### Application settings (for details, see laravel documentation)
