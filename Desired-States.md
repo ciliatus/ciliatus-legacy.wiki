@@ -1,6 +1,6 @@
 # Action
 
-An `Action` describes a desired state for a component (e.g. `Valve` or `Pump`). Actions are arranged within an `ActionSequence`.
+An `Action` describes a state for a component (e.g. turn `Valve` or `Pump` on). Actions are arranged within an `ActionSequence`.
 
 ## Relations
 
@@ -14,7 +14,7 @@ For example an ActionSequence to irrigate a terrarium contains two actions per d
 - Open a valve (for 10 minutes)
 - Start a pump (for 10 minutes)
 
-Each Action is sorted within it's sequence using the sequence_sort_id property. When fetching desired states, each scheduled ActionSequence will evaluate it's actions using this property and check if the dependencies to run this action are met (wait_for_started_action_id, wait_for_finished_action_id properties).
+Each Action is sorted within it's sequence using the sequence_sort_id property. When fetching desired states, each scheduled ActionSequence will evaluate it's Actions using this property and check if the dependencies to run this action are met (wait_for_started_action_id, wait_for_finished_action_id properties).
 
 
 ## Relations
