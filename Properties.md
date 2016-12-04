@@ -24,6 +24,14 @@ Describes the interval an animal should be fed a certain type of food
 * **Name:** What should be fed (e.g. crickets, etc)
 * **Value:** Interval in days
 
+### AnimalFeedingType
+
+Describes a type of food which can be fed
+
+
+* **Belongs to:** Animal
+* **Name:** Type of food
+* **Value:** n/a
 
 ### exif
 
