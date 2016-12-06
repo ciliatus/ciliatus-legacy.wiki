@@ -5,16 +5,6 @@ The `type` field describes it's usage, `name` and `value` it's content and `belo
 
 ## Types
 
-### AnimalFeeding
-
-Is created when adding an animal feeding.
-
-
-* **Belongs to:** Animal
-* **Name:** What was fed (e.g. crickets, etc)
-* **Value:** n/a
-
-
 ### AnimalFeedingSchedule
 
 Describes the interval an animal should be fed a certain type of food
