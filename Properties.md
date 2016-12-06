@@ -16,8 +16,8 @@ Describes the interval an animal should be fed a certain type of food
 
 ### AnimalFeedingType
 
-Describes a type of food which can be fed
-
+Describes a type of food which can be fed.
+Properties of this type are collected to generate the selection of food when creating an animal feeding.
 
 * **Belongs to:** Animal
 * **Name:** Type of food
