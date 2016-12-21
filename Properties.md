@@ -7,7 +7,7 @@ The `type` field describes it's usage, `name` and `value` it's content and `belo
 
 ### AnimalFeedingSchedule
 
-Describes the interval an animal should be fed a certain type of food
+Describes the interval at which an animal should be fed a certain type of food
 
 
 * **Belongs to:** Animal
@@ -35,7 +35,7 @@ Properties of this type are collected to generate the selection of food when cre
 
 ### AnimalWeighingSchedule
 
-Describes the interval in which an animal should be weighed
+Describes the interval at which an animal should be weighed in days.
 
 
 * **Belongs to:** Animal
