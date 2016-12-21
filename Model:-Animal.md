@@ -110,7 +110,7 @@ _/api/v1/animals_ (POST)
   },
   "meta": {
     "redirect": {
-      "uri": "https://yourdomain.com/controlunits/938e4030-597e-11e6-9444-ef9df51d1c6b/edit",
+      "uri": "https://yourdomain.com/animals/938e4030-597e-11e6-9444-ef9df51d1c6b/edit",
       "delay": 100
     }
   }
