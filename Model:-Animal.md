@@ -8,7 +8,7 @@ Namespace `app\Animal`
 * _hasMany_ App\File
 
 ## API examples
-_/api/v1/animals_ (GET)
+_/api/v1/animals_ (GET) / _/api/v1/animals/102c44e0-5f2f-11e6-810a-ed04fd91a3ca_ (GET)
 ```
 {
   "http_code": 200,
@@ -96,25 +96,6 @@ _/api/v1/animals_ (GET)
         "url": ""
       }
     ]
-  },
-  "meta": []
-}
-```
-
-_/api/v1/animals/102c44e0-5f2f-11e6-810a-ed04fd91a3ca_ (GET)
-```
-{
-  "http_code": 200,
-  "data": {
-    "id": "102c44e0-5f2f-11e6-810a-ed04fd91a3ca",
-    "latin_name": "deilephila elpenor",
-    "common_name": "Mittlerer Weinschwärmer",
-    "display_name": "Raupi",
-    "timestamps": {
-      "created": "2016-08-10 21:17:22",
-      "updated": "2016-08-10 21:17:59"
-    },
-    "terrarium_id": "526ec1c0-526b-11e6-9cf1-b1d119f520a5"
   },
   "meta": []
 }
