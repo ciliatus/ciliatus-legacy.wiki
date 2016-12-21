@@ -14,6 +14,15 @@ Describes the interval an animal should be fed a certain type of food
 * **Name:** What should be fed (e.g. crickets, etc)
 * **Value:** Interval in days
 
+### AnimalFeedingScheduleStartDate
+
+Sets a date from which on an animal feeding schedule is supposed to be active.
+Due/overdue alerts will only be generated once the start date has passed or a feeding of the same type occured after the start date.
+
+* **Belongs to:** Property (of type AnimalFeedingSchedule)
+* **Name:** n/a
+* **Value:** Start date
+
 ### AnimalFeedingType
 
 Describes a type of food which can be fed.
@@ -22,6 +31,25 @@ Properties of this type are collected to generate the selection of food when cre
 * **Belongs to:** Animal
 * **Name:** Type of food
 * **Value:** n/a
+
+
+### AnimalWeighingSchedule
+
+Describes the interval in which an animal should be weighed
+
+
+* **Belongs to:** Animal
+* **Name:** n/a
+* **Value:** Interval in days
+
+### AnimalFeedingScheduleStartDate
+
+Sets a date from which on an animal weighing schedule is supposed to be active.
+Due/overdue alerts will only be generated once the start date has passed or the animal was weighed after the start date.
+
+* **Belongs to:** Property (of type AnimalWeighingSchedule)
+* **Name:** n/a
+* **Value:** Start date
 
 ### exif
 
