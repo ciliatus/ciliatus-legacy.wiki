@@ -124,7 +124,7 @@ _/api/v1/animals/938e4030-597e-11e6-9444-ef9df51d1c6b_ (PUT)
   "data": [],
   "meta": {
     "redirect": {
-      "uri": "https://yourdomain.com/controlunits",
+      "uri": "https://yourdomain.com/animals/938e4030-597e-11e6-9444-ef9df51d1c6b",
       "delay": 1000
     }
   }
@@ -138,7 +138,7 @@ _/api/v1/animals/938e4030-597e-11e6-9444-ef9df51d1c6b_ (DELETE)
   "data": [],
   "meta": {
     "redirect": {
-      "uri": "https://yourdomain.com/controlunits",
+      "uri": "https://yourdomain.com/animals",
       "delay": 2000
     }
   }
