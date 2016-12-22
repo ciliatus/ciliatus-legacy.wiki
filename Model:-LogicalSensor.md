@@ -7,11 +7,6 @@ For example, the AM2302 includes a humidity and a temperature sensor, meaing AM2
 
 Controlunits read data from logical sensors through physical sensors and sends the retrieved data via /sensorreading (POST).
 
-## Relations
-
-* _belongsTo_ App\PhysicalSensor
-* _hasMany_ App\LogicalSensorThreshold
-* _hasMany_ App\Sensorreading
 
 ## API examples
 _/api/v1/logical_sensors_ (GET)
