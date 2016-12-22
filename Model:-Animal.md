@@ -1,12 +1,6 @@
 # Animal
 Namespace `app\Animal`
 
-
-## Relations
-
-* _belongsTo_ App\Terrarium
-* _hasMany_ App\File
-
 ## API examples
 _/api/v1/animals_ (GET) / _/api/v1/animals/102c44e0-5f2f-11e6-810a-ed04fd91a3ca_ (GET)
 ```
