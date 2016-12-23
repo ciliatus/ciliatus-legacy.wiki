@@ -58,7 +58,7 @@ Change pusher key in resources/assets/js/echo.js and call `gulp --production` to
 
 ### 5. Permissions
 
-Set read/write permissions on ./storage and ./bootstrap/cache folders
+Grant read/write permissions on ./storage and ./bootstrap/cache folders for the webserver user.
 
 ### 6. First login
 
