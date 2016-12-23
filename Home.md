@@ -32,13 +32,9 @@ Alternatively use the libraries already included
 
 ##### CriticalState settings
 * `DEFAULT_SOFT_STATE_DURATION_MINUTES` Default duration a CriticalState will remain a soft state.
-* `CACHE_API_TERRARIUM_SHOW_DURATION` How many minutes of should terraria/show data be kept in cache
-* `CACHE_API_TERRARIUM_GRAPH_DURATION` How many minutes of sensorreadings for terrarium history graph should be kept in cache
+* `PAGINATION_PER_PAGE` Default items per page from API index calls
 * `TERRARIUM_DEFAULT_HISTORY_MINUTES` How many minutes of sensorreadings for real time graphs should be loaded
 
-##### Cache settings
-* `CACHE_API_TERRARIUM_SHOW_DURATION` Duration in seconds that data received through /api/v1/terraria/<id> will be held in cache
-* `CACHE_API_TERRARIUM_GRAPH_DURATION` Duration in seconds the data for the Sensorreading graph of a terrairum should remain in cache.
 
 ##### Events and Broadcasting
 * `BROADCAST_DRIVER` Driver, for example Pusher
