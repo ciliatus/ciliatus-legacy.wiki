@@ -56,11 +56,15 @@ Populate your new database by running
 
 Change pusher key in resources/assets/js/echo.js and call `gulp --production` to recompile, or change it in the compiled version in /public/js/echo.js
 
-### 5. First login _(not yet implemented, see workaround)_
+### 5. Permissions
+
+Set read/write permissions on ./storage and ./bootstrap/cache folders
+
+### 6. First login
 
 Open `<yourdomain.com>/setup/<APP_KEY>` and follow the steps to create your first user.
 
-#### Workaround until first time setup is implemented
+**Alternatively:**
 
 Do the following to create your first user and grant him full admin abilities:
 
