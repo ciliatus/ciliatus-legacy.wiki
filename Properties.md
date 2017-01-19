@@ -5,6 +5,15 @@ The `type` field describes it's usage, `name` and `value` it's content and `belo
 
 ## Types
 
+### AnimalCaresheetProperty
+
+Compiled data and links for caresheets
+
+
+* **Belongs to:** Event
+* **Name:** Property name
+* **Value:** Property name value
+
 ### AnimalFeedingSchedule
 
 Describes the interval at which an animal should be fed a certain type of food
@@ -28,7 +37,7 @@ Due/overdue alerts will only be generated once the start date has passed or a fe
 Describes a type of food which can be fed.
 Properties of this type are collected to generate the selection of food when creating an animal feeding.
 
-* **Belongs to:** Animal
+* **Belongs to:** System
 * **Name:** Type of food
 * **Value:** n/a
 
@@ -50,6 +59,22 @@ Due/overdue alerts will only be generated once the start date has passed or the 
 * **Belongs to:** Property (of type AnimalWeighingSchedule)
 * **Name:** n/a
 * **Value:** Start date
+
+### BiographyEntryCategory
+
+Stores the cateogry of a biography entry
+
+* **Belongs to:** Event
+* **Name:** Category name
+* **Value:** n/a
+
+### BiographyEntryCategoryType
+
+Selectable category when creating a biography entry.
+
+* **Belongs to:** System
+* **Name:** Category name
+* **Value:** Icon name (material icon)
 
 ### exif
 
