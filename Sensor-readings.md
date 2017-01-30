@@ -1,7 +1,7 @@
 # Sensor readings
 Namespace `app\Sensorreading`
 
-A sensorreading represents a value of a logical sensor at a given time. Multiple sensoreadings can be grouped by a shared `sensorreadinggroup_id` for example when a humidity and temperature reading belong together or multiple sensors in one terrarium send a value of the same type (e.g. temperature_celsius) and the average should be used as the final value.
+A sensorreading represents a value of a logical sensor at a given time. Multiple sensoreadings can be grouped by a shared `group_id` for example when a humidity and temperature reading belong together or multiple sensors in one terrarium send a value of the same type (e.g. temperature_celsius) and the average should be used as the final value.
 
 
 ## API examples
