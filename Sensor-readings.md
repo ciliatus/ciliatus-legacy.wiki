@@ -6,7 +6,7 @@ A sensorreading represents a value of a logical sensor at a given time. Multiple
 
 ## API examples
 Submitting a sensorreading:
-
+_/api/v1/sensorreadings_ (POST)
 ```
 {
     'group_id': <random uuid>
