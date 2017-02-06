@@ -35,7 +35,7 @@ For example: "If _CriticalState_ is present because _sensor reading type_ is _hi
 Once an action sequence is running a controlunit can fetch it's components' desired state.
 This means if a control unit controls a component which's state is affected by an action sequence (e.g. Humidify a terrarium -> start Pump) it's desired state will be returned. If no desired state is returned for a component it should be off.
 
-# API
+## API example
 
 /api/v1/controlunits/\<id\>/fetch_desired_states:
 
