@@ -1,6 +1,6 @@
 # Generic component types
 
-An `GenericComponentType` acts as a template to create `GenericComponent`s. You can define the name (e.g. Fan), their properties (e.g. RPM, air flow direction) and their possible states (e.g. running, stopped).
+A `GenericComponentType` acts as a template to create `GenericComponent`s. You can define the name (e.g. Fan), their properties (e.g. RPM, air flow direction) and their possible states (e.g. running, stopped).
 
 # Generic components
 
