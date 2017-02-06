@@ -28,7 +28,7 @@ For example: "Trigger _ActionSequence_ once _LogicalSensor_ is _greater/leser_ t
 
 When assigning an intention to an action sequence you basically define it's usage. You can select a type of sensor reading (e.g. humidity) and the intended effect the action sequence on this value (e.g. lower humidity). When a critical state is created which can be solved by this intention.
 
-For example: "If _CriticalState_ is present because _sensor reading type_ is _higher/lower_ than it's threshold find _ActionSequence_ which has _ActionSequenceIntention_ to _increase/decrease_ it."
+For example: "If _CriticalState_ is present because _sensor reading type_ is _higher/lower_ than it's threshold find _ActionSequence_ with _ActionSequenceIntention_ to _increase/decrease_ it."
 
 # DesiredStates
 
