@@ -1,4 +1,4 @@
-# Schedule
+# Schedule (v1.3-beta and later)
 
 To maintain critical states, keep caches up to date and your database healthy you should run `artisan schedule:run` every minute.
 
