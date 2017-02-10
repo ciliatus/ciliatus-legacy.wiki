@@ -14,3 +14,4 @@ DELETE FROM logs WHERE associatedWith_type IS NULL XOR associatedWith_id IS NULL
 
 1. Copy all files from the repo and overwrite old files, then call `php artisan migrate` to update your database.
 2. Run `php artisan update:v1.2tov1.3`
+3. Modify the cronjob you used to maintain critical states to [php artisan schedule:run](https://github.com/matthenning/ciliatus/wiki/Schedule)
