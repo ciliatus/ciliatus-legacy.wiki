@@ -1,6 +1,8 @@
 # Schedule
 
-To maintain critical states, keep caches up to date and your database healthy you should run `artisan schedule:run` every minute. Best practice is a cronjob:
+To maintain critical states, keep caches up to date and your database healthy you should run `artisan schedule:run` every minute.
+
+The simplest way to achieve this is to set up a cronjob:
 
 
 ```
