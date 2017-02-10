@@ -14,7 +14,7 @@ DELETE FROM logs WHERE source_type IS NULL OR source_id IS NULL;
 DELETE FROM logs WHERE associatedWith_type IS NULL XOR associatedWith_id IS NULL;
 ```
 
-Next populate the new fields in the logs table using this script:
+Next populate the new fields in the logs table using this PHP script (for example via `php artisan tinker`):
 
 ```
 foreach (App\Log::get() as $l) {
