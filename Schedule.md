@@ -1,6 +1,11 @@
 # Schedule (v1.3-beta and later)
 
-To maintain critical states, keep caches up to date and your database healthy you should run `artisan schedule:run` every minute.
+Ciliatus uses artisan schedules to run timed tasks.
+These tasks include:
+* Creating/deleting/updating critical states
+* Sending scheduled notifications like alerts
+* Rebuilding caches to accelerate page load times
+
 
 The simplest way to achieve this is to set up a cronjob:
 
