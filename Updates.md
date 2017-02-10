@@ -2,7 +2,7 @@
 
 ## Basics
 
-Copy all files from the repo and overwrite old files, then call `php:artisan migrate` to update your database.
+Copy all files from the repo and overwrite old files, then call `php artisan migrate` to update your database.
 
 ## Logs
 
