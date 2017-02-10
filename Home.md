@@ -60,7 +60,9 @@ Change pusher key in resources/assets/js/echo.js and call `gulp --production` to
 
 Grant read/write permissions on ./storage and ./bootstrap/cache folders for the webserver user.
 
-### 6. First login
+### 6. [Setup cronjob to maintain database](https://github.com/matthenning/ciliatus/wiki/Schedule)
+
+### 7. First login
 
 Open `<yourdomain.com>/setup/<APP_KEY>` and follow the steps to create your first user.
 
