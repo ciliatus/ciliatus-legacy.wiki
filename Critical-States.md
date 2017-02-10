@@ -9,7 +9,11 @@ When a `LogicalSensorThreshold` fades, the `CriticalState` will again check whet
 ## Creating and recovering CriticalStates
 
 CriticalStates are created/recovered by evaluating LogicalSensor data and comparing them to their assigned thresholds.
-This process is trigged by calling /api/v1/critical_states/evaluate
+This process is trigged by calling /api/v1/critical_states/evaluate.
+
+#### Depracted as of v1.3-beta
+#### New version: [Schedule](https://github.com/matthenning/ciliatus/wiki/Schedule)
+
 As an example you could use a cron job which calls this URI every minute, like this:
 
 ```
