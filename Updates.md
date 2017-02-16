@@ -21,6 +21,8 @@ DELETE FROM logs WHERE associatedWith_type IS NULL XOR associatedWith_id IS NULL
 
 ### Post Update
 
-#### Passport
+#### Passport/OAuth
 
 Run `php artisan passport:install` to generate your own passport encryption keys.
+
+Controlunits will need to use OAuth from now on. A new version of the python controlunit script will be available. Create a personal access token in the controlunit's user's settings.
