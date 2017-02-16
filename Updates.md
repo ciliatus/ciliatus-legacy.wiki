@@ -2,6 +2,8 @@
 
 ### Preparation
 
+#### Logs
+
 To remove corrupted and incomplete log entries, call these queries on your database:
 
 ```
@@ -12,6 +14,13 @@ DELETE FROM logs WHERE associatedWith_type IS NULL XOR associatedWith_id IS NULL
 
 ### Update
 
-1. Copy all files from the repo and overwrite old files, then call `php artisan migrate` to update your database.
-2. Run `php artisan update:v1.2tov1.3`
-3. Modify the cronjob you used to maintain critical states to [php artisan schedule:run](https://github.com/matthenning/ciliatus/wiki/Schedule)
+1. Copy all files from the repo and overwrite old files
+2. Call `php artisan migrate` to update your database.
+3. Run `php artisan update:v1.2tov1.3`
+4. Modify the cronjob you used to maintain critical states to [php artisan schedule:run](https://github.com/matthenning/ciliatus/wiki/Schedule)
+
+### Post Update
+
+#### Passport
+
+Run `php artisan passport:install` to generate your own passport encryption keys.
