@@ -4,7 +4,7 @@
 
 #### Logs
 
-To remove corrupted and incomplete log entries, call these queries on your database:
+To remove corrupted and incomplete log entries, execute these queries on your database:
 
 ```
 DELETE FROM logs WHERE target_type IS NULL OR target_id IS NULL;
