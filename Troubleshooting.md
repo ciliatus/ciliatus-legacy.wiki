@@ -26,3 +26,8 @@ Make sure your memcache service is running. `service memcache status`
 You probably forgot to install the php driver for your chosen database provider.
 
 In case of MySQL/MariaDB you can install them like this: `apt-get install php7.0-mysql`
+
+### BroadcastException in PusherBroadcaster.php: 404 NOT FOUND
+
+If you con't intend to use pusher or another push service, you'll have to change the default broadcast driver to `log`.
+You should do this in your `.env` file by changing the variable `BROADCAST_DRIVER`.
