@@ -1,5 +1,4 @@
 # PhysicalSensor
-Namespace `app\PhysicalSensor`
 
 A physical sensor has at least one logical sensor.
 
@@ -8,7 +7,6 @@ For example, the AM2302 includes a humidity and a temperature sensor, meaing AM2
 Controlunits read data from logical sensors through physical sensors and sends the retrieved data via /sensorreading (POST).
 
 # LogicalSensor
-Namespace `app\LogicalSensor`
 
 A logical sensor belongs to a physical sensor.
 
@@ -23,7 +21,6 @@ A `LogicalSensor` can have multiple thresholds. The threshold describes a time, 
 If a `LogicalSensor`'s raw value is not withing the currently active threshold's bounds, it will be considered as breached an create a `CriticalState`
 
 # Sensor readings
-Namespace `app\Sensorreading`
 
 A sensorreading represents a value of a logical sensor at a given time. Multiple sensoreadings can be grouped by a shared `group_id` for example when a humidity and temperature reading belong together or multiple sensors in one terrarium send a value of the same type (e.g. temperature_celsius) and the average should be used as the final value.
 
