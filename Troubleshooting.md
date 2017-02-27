@@ -23,4 +23,6 @@ Make sure your memcache service is running. `service memcache status`
 
 ### QueryException: could not find driver (SQL: select * from `properties` where `type` = SetupCompleted)
 
-Make sure your database connection settings in `.env` are correct.
+You probably forgot to install the php driver for your chosen database provider.
+
+In case of MySQL/MariaDB you can install them like this: `apt-get install php7.0-mysql`
