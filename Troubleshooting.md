@@ -8,3 +8,19 @@ This overview will give basic tips for a Ciliatus installation on Ubuntu 16.04 u
 
 Install the missing dependancies like this:
 `apt-get install php7.0-curl php7.0-json`
+
+### RuntimeException: The only supported ciphers are AES-128-CBC and AES-256-CBC with the correct key lengths
+
+You might have forgotten to call `php artisan key:generate`.
+
+### Class 'Memcached' not found
+
+Make sure you have installed Memcache for php:
+
+`apt-get install memcached`
+
+### Could not establish Memcached connection.
+
+Make sure your memcache service is running.
+
+`service memcache status`
