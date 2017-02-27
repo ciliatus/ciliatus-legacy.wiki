@@ -22,6 +22,24 @@ A `LogicalSensor` can have multiple thresholds. The threshold describes a time, 
 
 If a `LogicalSensor`'s raw value is not withing the currently active threshold's bounds, it will be considered as breached an create a `CriticalState`
 
+# Sensor readings
+Namespace `app\Sensorreading`
+
+A sensorreading represents a value of a logical sensor at a given time. Multiple sensoreadings can be grouped by a shared `group_id` for example when a humidity and temperature reading belong together or multiple sensors in one terrarium send a value of the same type (e.g. temperature_celsius) and the average should be used as the final value.
+
+
+## API examples
+Submitting a sensorreading:
+
+_/api/v1/sensorreadings_ (POST)
+```
+{
+    'group_id': <random uuid>
+    'logical_sensor_id': 22c2db80-526f-11e6-a3b4-9f0c220ec948,
+    'rawvalue': 23.5902932
+}
+```
+
 # CriticalStates
 
 A `CriticalState` is created when a `LogicalSensorThreshold` is being breached (for now - more thresholds might be introduced later), as long as the `LogicalSensorThreshold` is active. Upon creation a `CriticalState` is in a soft state. After `DEFAULT_SOFT_STATE_DURATION_MINUTES` is up the CriticalState will change to a hard state and checks whether notifications should be sent out.
