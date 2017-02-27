@@ -45,6 +45,10 @@ Populate your new database by running
 
 `php artisan:migrate`
 
+_v1.3-beta and up:_
+
+Install passport: `php artisan passport:install`
+
 ### 4. Broadcasting provider
 
 #### Pusher
