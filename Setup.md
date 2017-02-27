@@ -32,7 +32,7 @@ Alternatively use the libraries already included
 
 
 ##### Events and Broadcasting
-* `BROADCAST_DRIVER` Driver, for example Pusher
+* `BROADCAST_DRIVER` Driver used to push events in real time. The default choice will be pusher. If you don't intend to use any of those services you should use `log`.
 
 ##### Broadcasting provider: Pusher
 * `PUSHER_KEY`
