@@ -1,3 +1,27 @@
+# PhysicalSensor
+Namespace `app\PhysicalSensor`
+
+A physical sensor has at least one logical sensor.
+
+For example, the AM2302 includes a humidity and a temperature sensor, meaing AM2302 is the PhysicalSensor and has two LogcalSensors.
+
+Controlunits read data from logical sensors through physical sensors and sends the retrieved data via /sensorreading (POST).
+
+# LogicalSensor
+Namespace `app\LogicalSensor`
+
+A logical sensor belongs to a physical sensor.
+
+For example, the AM2302 includes a humidity and a temperature sensor, meaing AM2302 is the PhysicalSensor and has two LogcalSensors.
+
+Controlunits read data from logical sensors through physical sensors and sends the retrieved data via /sensorreading (POST).
+
+# LogicalSensorThreshold
+
+A `LogicalSensor` can have multiple thresholds. The threshold describes a time, from which on it is active and a value range.
+
+If a `LogicalSensor`'s raw value is not withing the currently active threshold's bounds, it will be considered as breached an create a `CriticalState`
+
 # CriticalStates
 
 A `CriticalState` is created when a `LogicalSensorThreshold` is being breached (for now - more thresholds might be introduced later), as long as the `LogicalSensorThreshold` is active. Upon creation a `CriticalState` is in a soft state. After `DEFAULT_SOFT_STATE_DURATION_MINUTES` is up the CriticalState will change to a hard state and checks whether notifications should be sent out.
