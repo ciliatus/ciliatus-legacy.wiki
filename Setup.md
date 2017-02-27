@@ -55,7 +55,7 @@ Change pusher key in resources/assets/js/echo.js and call `gulp --production` to
 
 Grant read/write permissions on ./storage and ./bootstrap/cache folders for the webserver user.
 
-### 6. [Setup cronjob to maintain database](https://github.com/matthenning/ciliatus/wiki/Schedule)
+### 6. [Setup cronjob to maintain database](https://github.com/matthenning/ciliatus/wiki/Setup#schedule-v13-beta-and-later)
 
 ### 7. First login
 
