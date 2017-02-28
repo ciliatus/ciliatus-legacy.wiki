@@ -1,16 +1,19 @@
+# Overview
 
-# LogicalSensorThreshold
+Monitoring 
 
-A `LogicalSensor` can have multiple thresholds. The threshold describes a time, from which on it is active and a value range.
+## Sensor readings
 
-If a `LogicalSensor`'s raw value is not withing the currently active threshold's bounds, it will be considered as breached an create a `CriticalState`
+A sensor reading represents a value of a logical sensor at a given time. 
 
-# Sensor readings
+When submitting sensor readings you have to assign group IDs so Ciliatus knows which readings belong together. This means every time you start to retrieve and submit sensor data you have to generate a new random UUID as a group id (see API example).
 
-A sensorreading represents a value of a logical sensor at a given time. Multiple sensoreadings can be grouped by a shared `group_id` for example when a humidity and temperature reading belong together or multiple sensors in one terrarium send a value of the same type (e.g. temperature_celsius) and the average should be used as the final value.
+This allows Ciliatus to:
+* Calculate averages for a terrarium at a given time if you have multiple sensors of the same type installed
+* Match readings of different types for a terrarium to a single point in time if two related readings (e.g. humidity and temperature of the same terrarium) are not submitted at the exact same time to avoid gaps in graphs.
 
 
-## API examples
+### API examples
 Submitting a sensorreading:
 
 _/api/v1/sensorreadings_ (POST)
@@ -21,6 +24,12 @@ _/api/v1/sensorreadings_ (POST)
     'rawvalue': 23.5902932
 }
 ```
+
+## LogicalSensorThreshold
+
+A `LogicalSensor` can have multiple thresholds. The threshold describes a time, from which on it is active and a value range.
+
+If a `LogicalSensor`'s raw value is not withing the currently active threshold's bounds, it will be considered as breached an create a `CriticalState`
 
 # CriticalStates
 
