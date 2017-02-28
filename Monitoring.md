@@ -1,6 +1,6 @@
 # Overview
 
-Ciliatus monitoring works by submitting [sensor readings](#sensorreadings), defining a [time and value range](#logicalsensorthreshold) in which those readings are considered healthy and when they are considered [critical](#criticalstates).
+Ciliatus monitoring works by submitting [sensor readings](#sensor-readings), defining a [time and value range](#logicalsensorthreshold) in which those readings are considered healthy and when they are considered [critical](#criticalstates).
 
 Finally you can setup (notifications)[#notifications] to alert in case your defined thresholds are breached.
 
