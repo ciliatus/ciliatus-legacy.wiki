@@ -43,7 +43,9 @@ _/api/v1/sensorreadings_ (POST)
 
 # LogicalSensorThreshold
 
-A `LogicalSensor` can have multiple thresholds. The threshold describes a time, from which on it is active and a value range.
+A `LogicalSensor` can have multiple thresholds. A threshold defines a reference value and whether the sensor's reading should stay below or above this value. 
+
+The threshold's `starts_at` property defines a time of day from which on the threshold is active. The currently active threshold per sensor is determined by sorting them by `starts_at` in descending order and selecting the first one which's `starts_at` property is lower then the current time of day.
 
 If a `LogicalSensor`'s raw value is not withing the currently active threshold's bounds, it will be considered as breached an create a `CriticalState`
 
