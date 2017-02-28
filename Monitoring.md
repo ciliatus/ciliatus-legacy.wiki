@@ -13,18 +13,6 @@ This allows Ciliatus to:
 * Match readings of different types for a terrarium to a single point in time if two related readings (e.g. humidity and temperature of the same terrarium) are not submitted at the exact same time to avoid gaps in graphs.
 
 
-### API examples
-Submitting a sensorreading:
-
-_/api/v1/sensorreadings_ (POST)
-```
-{
-    'group_id': <random uuid>
-    'logical_sensor_id': 22c2db80-526f-11e6-a3b4-9f0c220ec948,
-    'rawvalue': 23.5902932
-}
-```
-
 ### Example
 
 This is an example procedure of how you could submit sensor data to Ciliatus with two logical sensors.
@@ -38,6 +26,18 @@ This is an example procedure of how you could submit sensor data to Ciliatus wit
 5. Submit sensor 2
 6. Sleep for n seconds
 7. Go to step 1.
+
+### API examples
+Submitting a sensorreading:
+
+_/api/v1/sensorreadings_ (POST)
+```
+{
+    'group_id': <random uuid>
+    'logical_sensor_id': 22c2db80-526f-11e6-a3b4-9f0c220ec948,
+    'rawvalue': 23.5902932
+}
+```
 
 ## LogicalSensorThreshold
 
