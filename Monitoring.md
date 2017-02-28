@@ -57,9 +57,11 @@ When a `LogicalSensorThreshold` fades, the `CriticalState` will again check whet
 
 ## Creating and recovering CriticalStates
 
-CriticalStates are created/recovered by evaluating LogicalSensor data and comparing them to their assigned thresholds.
+CriticalStates are created and recovered by evaluating `LogicalSensor` readings and comparing them to their assigned thresholds. 
 
-### [Use cronjobs to run maintain critical states.](https://github.com/matthenning/ciliatus/wiki/Schedule)
+Upon creation a critical state is considered "soft". If the reading stays above or below it's threshold for the sensor's `soft_state_duration_minutes` property (default 10 minutes) the soft-flag will be removed and notifications will be sent out.
+
+### [Use cronjobs to run maintain critical states.](https://github.com/matthenning/ciliatus/wiki/Setup#8-schedules)
 
 # Notifications
 
