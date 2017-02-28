@@ -63,7 +63,7 @@ The `CriticalState` will call `check_notifications_enabled` on the model it belo
 
 When the sensor is in healthy condition again, the critical state will again check whether it should send out notifications, send them if necessary and fades.
 
-### [Use cronjobs to run maintain critical states.](https://github.com/matthenning/ciliatus/wiki/Setup#8-schedules)
+### [Use cronjobs to maintain critical states.](https://github.com/matthenning/ciliatus/wiki/Setup#8-schedules)
 
 # Notifications
 
