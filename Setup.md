@@ -59,9 +59,7 @@ Change pusher key in resources/assets/js/echo.js and call `gulp --production` to
 
 Grant read/write permissions on ./storage and ./bootstrap/cache folders for the webserver user.
 
-### 6. [Setup cronjob to maintain database](https://github.com/matthenning/ciliatus/wiki/Setup#schedule-v13-beta-and-later)
-
-### 7. First login
+### 6. First login
 
 Open `<yourdomain.com>/setup/<APP_KEY>` and follow the steps to create your first user.
 
@@ -75,7 +73,7 @@ $u = App\User::create(['name' => 'YourNewUsername', 'email' => 'YourEmail', 'pas
 $u->grantFullAbilities()
 ```
 
-### 8. Schedules
+### 7. Schedules
 
 _v1.3-beta and later_
 
