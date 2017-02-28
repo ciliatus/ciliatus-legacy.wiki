@@ -35,3 +35,7 @@ You should do this in your `.env` file by changing the variable `BROADCAST_DRIVE
 ### laravel/framework vX.y.z requires ext-mbstring * -> the requested PHP extension mbstring is missing from your system.
 
 Install mbstring: `apt-get install php7.0-mbstring`
+
+###  phpunit/phpunit X.y.z requires ext-dom * -> the requested PHP extension dom is missing from your system.
+
+Install the php XML extension: apt-get install php7.0-xml
