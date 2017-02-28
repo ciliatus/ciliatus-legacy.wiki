@@ -6,7 +6,7 @@ Monitoring
 
 A sensor reading represents a value of a logical sensor at a given time. 
 
-When submitting sensor readings you have to assign group IDs so Ciliatus knows which readings belong together. This means every time you start to retrieve and submit sensor data you have to generate a new random UUID as a group id (see API example).
+When submitting sensor readings you have to assign group IDs so Ciliatus knows which readings belong together. This means every time you start to retrieve and submit sensor data you have to generate a new random UUID as a group id (see [example](#example)).
 
 This allows Ciliatus to:
 * Calculate averages for a terrarium at a given time if you have multiple sensors of the same type installed
@@ -21,13 +21,13 @@ This is an example procedure of how you could submit sensor data to Ciliatus wit
 
 1. Generate new group id
 2. Read sensor 1
-3. Submit sensor 1 (see API example)
+3. Submit sensor 1 (see [API example](#api-example))
 4. Read sensor 2
 5. Submit sensor 2
 6. Sleep for n seconds
 7. Go to step 1.
 
-### API examples
+### API example
 Submitting a sensorreading:
 
 _/api/v1/sensorreadings_ (POST)
