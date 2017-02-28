@@ -25,6 +25,20 @@ _/api/v1/sensorreadings_ (POST)
 }
 ```
 
+### Example
+
+This is an example procedure of how you could submit sensor data to Ciliatus with two logical sensors.
+
+[Ciliatus Controlunit](https://github.com/matthenning/ciliatus_controlunit) implements this procedure.
+
+1. Generate new group id
+2. Read sensor 1
+3. Submit sensor 1 (see API example)
+4. Read sensor 2
+5. Submit sensor 2
+6. Sleep for n seconds
+7. Go to step 1.
+
 ## LogicalSensorThreshold
 
 A `LogicalSensor` can have multiple thresholds. The threshold describes a time, from which on it is active and a value range.
