@@ -51,7 +51,7 @@ If a `LogicalSensor`'s raw value is not withing the currently active threshold's
 
 # CriticalStates
 
-A `CriticalState` is created when a `LogicalSensorThreshold` is being breached (for now - more thresholds might be introduced later), as long as the `LogicalSensorThreshold` is active. Upon creation a `CriticalState` is in a soft state. After `DEFAULT_SOFT_STATE_DURATION_MINUTES` is up the CriticalState will change to a hard state and checks whether notifications should be sent out.
+A `CriticalState` is created when a `LogicalSensorThreshold` is being breached, as long as the `LogicalSensorThreshold` is active. Upon creation a `CriticalState` is in a soft state. After `DEFAULT_SOFT_STATE_DURATION_MINUTES` is up the CriticalState will change to a hard state and checks whether notifications should be sent out.
 
 The `CriticalState` will call `check_notifications_enabled` on the model it belongs to. (e.g. a `LogicalSensor`). This model will either check it's `notifications_enabled` property or again asks the model it belongs to by calling `check_notifications_enabled` on it, until a model with the `check_notifications_enabled` is found.
 
