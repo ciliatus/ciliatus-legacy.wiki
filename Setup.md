@@ -75,7 +75,9 @@ $u = App\User::create(['name' => 'YourNewUsername', 'email' => 'YourEmail', 'pas
 $u->grantFullAbilities()
 ```
 
-# Schedule (v1.3-beta and later)
+### 8. Schedules
+
+_v1.3-beta and later_
 
 Ciliatus uses artisan schedules to run timed tasks.
 These tasks include:
