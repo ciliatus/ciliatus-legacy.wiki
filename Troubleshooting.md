@@ -31,3 +31,7 @@ In case of MySQL/MariaDB you can install them like this: `apt-get install php7.0
 
 If you con't intend to use pusher or another push service, you'll have to change the default broadcast driver to `log`.
 You should do this in your `.env` file by changing the variable `BROADCAST_DRIVER`.
+
+### laravel/framework vX.y.z requires ext-mbstring * -> the requested PHP extension mbstring is missing from your system.
+
+Install mbstring: `apt-get install php7.0-mbstring`
