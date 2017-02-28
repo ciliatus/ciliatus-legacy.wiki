@@ -41,7 +41,7 @@ _/api/v1/sensorreadings_ (POST)
 }
 ```
 
-## LogicalSensorThreshold
+# LogicalSensorThreshold
 
 A `LogicalSensor` can have multiple thresholds. The threshold describes a time, from which on it is active and a value range.
 
