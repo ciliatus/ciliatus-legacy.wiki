@@ -51,17 +51,17 @@ If a `LogicalSensor`'s raw value is not withing the currently active threshold's
 
 # CriticalStates
 
-A `CriticalState` is created when a `LogicalSensorThreshold` is being breached, as long as the `LogicalSensorThreshold` is active. Upon creation a `CriticalState` is in a soft state. After `DEFAULT_SOFT_STATE_DURATION_MINUTES` is up the CriticalState will change to a hard state and checks whether notifications should be sent out.
-
-The `CriticalState` will call `check_notifications_enabled` on the model it belongs to. (e.g. a `LogicalSensor`). This model will either check it's `notifications_enabled` property or again asks the model it belongs to by calling `check_notifications_enabled` on it, until a model with the `check_notifications_enabled` is found.
-
-When a `LogicalSensorThreshold` fades, the `CriticalState` will again check whether it should send out notifications and send them if necessary.
+A `CriticalState` is created when a `LogicalSensorThreshold` is being breached, as long as the `LogicalSensorThreshold` is active.
 
 ## Creating and recovering CriticalStates
 
 CriticalStates are created and recovered by evaluating `LogicalSensorReadings` and comparing them to their sensor's assigned thresholds. 
 
-Upon creation a critical state is considered "soft". If the reading stays above or below it's threshold for the sensor's `soft_state_duration_minutes` property (default 10 minutes) the soft-flag will be removed and notifications will be sent out.
+Upon creation a critical state is considered "soft". If the reading stays above or below it's threshold for the sensor's `soft_state_duration_minutes` property (or environment variable `DEFAULT_SOFT_STATE_DURATION_MINUTES` if the property is null) the soft-flag will be removed and notifications will be sent out.
+
+The `CriticalState` will call `check_notifications_enabled` on the model it belongs to. (e.g. a `LogicalSensor`). This model will either check it's `notifications_enabled` property or again asks the model it belongs to by calling `check_notifications_enabled` on it, until a model with `check_notifications_enabled` is found. If none is found, no notifications will be sent out.
+
+When the sensor is in healthy condition again, the critical state will again check whether it should send out notifications, send them if necessary and fades.
 
 ### [Use cronjobs to run maintain critical states.](https://github.com/matthenning/ciliatus/wiki/Setup#8-schedules)
 
