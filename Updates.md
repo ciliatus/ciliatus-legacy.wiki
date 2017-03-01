@@ -1,4 +1,4 @@
-## v1.2-beta -> v1.3-beta (under development)
+## v1.2-beta -> v1.3-beta
 
 ### Preparation
 
