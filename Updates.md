@@ -1,3 +1,20 @@
+## v1.3-beta -> v1.4-beta
+
+### Preparation
+
+_n/a_
+
+### Update
+
+1. Copy all files from the repo and overwrite old files
+2. Call `php artisan migrate` to update your database.
+3. Run `php artisan update:v1.3tov1.4`
+
+### Post Update
+
+_n/a_
+
+
 ## v1.2-beta -> v1.3-beta
 
 ### Preparation
