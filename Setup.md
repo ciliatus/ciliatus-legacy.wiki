@@ -1,6 +1,5 @@
 ### 1. (Optional) Download required vendor libraries
-Run `composer update`
-Alternatively use the libraries already included
+Run `composer update` to pull vendor libraries
 
 ### 2. rename `.env.example` to `.env` and modify as needed
 ##### Application settings (for details, see laravel documentation)
